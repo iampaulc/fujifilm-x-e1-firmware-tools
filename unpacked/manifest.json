@@ -1,0 +1,30 @@
+{
+  "model": "X-E1",
+  "slug": "x-e1",
+  "processor": "Unknown",
+  "file": "FWUP0001.DAT",
+  "version": "2.113",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "2cd3be7c65a3c269a1be230180d6da9634c37755389963705c35ae1081090a63",
+  "streams": [
+    {
+      "file": "stream_00_0x10025c.bin",
+      "offsetHex": "0x10025c",
+      "wordBits": 32,
+      "baseHex": "0x774000",
+      "entryHex": "0x8552f8",
+      "gzName": "stream_00_0x10025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x24025c.bin",
+      "offsetHex": "0x24025c",
+      "wordBits": 32,
+      "baseHex": "0xe09400",
+      "entryHex": "0xf52984",
+      "gzName": "stream_01_0x24025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
